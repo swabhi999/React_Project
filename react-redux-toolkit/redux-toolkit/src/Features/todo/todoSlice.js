@@ -29,6 +29,8 @@ export const todoSlice = createSlice({
     } 
    }   // reducers contains the properties and function
 })
+
+
 console.log(todoSlice.actions);
 
 export const { addTodo,removeTodo} = todoSlice.actions;
